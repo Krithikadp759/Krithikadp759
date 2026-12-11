@@ -1,235 +1,209 @@
 
 
-<!-- PROFILE HEADER -->
 
-<h1 align="center">Hi 👋, I'm Krithika D P</h1>
+<!-- ===================================================== -->
+<!--                 KRITHIKA D P - PROFILE                 -->
+<!-- ===================================================== -->
 
-<h3 align="center">
-AI & Machine Learning Graduate | Python Developer | Aspiring AI/ML Engineer
-</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%26+Machine+Learning;Building+Real-World+AI+Applications;Python+%7C+Machine+Learning+%7C+Deep+Learning;Always+Learning+and+Building" alt="Typing SVG" />
+# Hi there, I'm Krithika D P 👋
+
+### Artificial Intelligence & Machine Learning Graduate
+
+**Aspiring Software Engineer | QA Engineer | Java & Python Developer | AI/ML Enthusiast**
+
+<p>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Real-World+Software+Projects;Exploring+AI+%26+Machine+Learning;Passionate+About+Software+Quality;Learning+and+Growing+Every+Day" alt="Typing SVG" />
 </p>
 
-<p align="center">
+<p>
   <a href="https://github.com/Krithikadp759">
-    <img src="https://komarev.com/ghpvc/?username=Krithikadp759&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
+    <img src="https://komarev.com/ghpvc/?username=Krithikadp759&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
   </a>
   <a href="https://github.com/Krithikadp759?tab=followers">
-    <img src="https://img.shields.io/github/followers/Krithikadp759?label=Followers&style=social" alt="GitHub followers"/>
+    <img src="https://img.shields.io/github/followers/Krithikadp759?label=Followers&style=social" alt="GitHub Followers"/>
   </a>
 </p>
+
+</div>
 
 ---
 
 ## 👩‍💻 About Me
 
-🎓 Graduate in **Artificial Intelligence & Machine Learning (B.E.)**
+I am an **Artificial Intelligence and Machine Learning graduate** with a strong interest in software development, quality assurance, and intelligent technology solutions.
 
-🤖 Interested in Artificial Intelligence, Machine Learning, Deep Learning and Data Science.
+I enjoy building practical applications, exploring new technologies, solving programming problems, and improving software quality through testing.
 
-🐍 Working with Python to develop intelligent applications and solve real-world problems.
-
-🧠 Interested in Computer Vision, Natural Language Processing and Generative AI.
-
-💻 Also building full-stack applications using Java, Spring Boot, React and MySQL.
-
-🔍 Exploring software quality through Manual Testing and Selenium Automation.
-
-🌱 Continuously learning, experimenting and improving my technical skills.
-
-🎯 **Career Objective:** To begin my career in AI/ML or Software Development, contribute to meaningful projects and grow as a technology professional.
-
----
-
-## 🛠️ Technical Skills
-
-### 💻 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,js" />
-</p>
-
-### 🤖 AI & Machine Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,opencv" />
-</p>
-
-**Areas of Interest:**
-- Machine Learning
-- Deep Learning
-- Computer Vision
-- Natural Language Processing (NLP)
-- Generative AI
-- Data Science
-
-### 🌐 Web Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,spring,flask" />
-</p>
-
-### 🗄️ Database & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,idea" />
-</p>
-
-### 🧪 Software Testing
-
-- Manual Testing
-- Test Case Design
-- Test Scenarios
-- Selenium WebDriver
-- TestNG
-- Maven
-- Page Object Model (POM)
-
----
-
-## 🚀 Featured Projects
-
-### 1. 🍽️ Smart Plate – AI-Driven Nutrition & Allergy Detection
-
-An AI-based application designed to analyze food images and provide nutritional and allergy-related insights.
-
-**Technologies:** Python, TensorFlow, Keras, CNN, OpenCV, Streamlit.
-
-**Key Features:**
-- Food image recognition using Deep Learning.
-- Nutritional analysis.
-- Allergy-related food insights.
-- Image processing.
-- Interactive Streamlit interface.
-
-🔗 **Project:** [Add your Smart Plate repository link here]
-
----
-
-### 2. 🛡️ Smart Surveillance Software
-
-An intelligent surveillance application combining computer vision and AI techniques for automated monitoring.
-
-**Technologies:** Python, OpenCV, Dlib, NumPy, HOG, SVM, ResNet-34, DistilBERT.
-
-**Key Features:**
-- Face recognition.
-- Intelligent video monitoring.
-- Computer vision-based detection.
-- AI chatbot integration.
-- Automated analysis.
-
-🔗 **Project:** [Add your Smart Surveillance repository link here]
-
----
-
-### 3. 💻 Laptop Price Prediction
-
-A Machine Learning web application that predicts laptop prices based on product specifications.
-
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, Flask, HTML, CSS, JavaScript.
-
-**Key Features:**
-- Data preprocessing.
-- Machine Learning model development.
-- Random Forest regression.
-- Model evaluation.
-- Flask-based web application.
-
-🔗 **Project:** [Add your Laptop Price Prediction repository link here]
-
----
-
-### 4. 🎓 StudentHub – Student Management System
-
-A full-stack CRUD application for managing student information.
-
-**Technologies:** Java 17, Spring Boot, Spring Data JPA, MySQL, React, Vite, Axios.
-
-**Key Features:**
-- Add, edit and delete student records.
-- Search student details.
-- REST API integration.
-- React frontend and Spring Boot backend.
-
-🔗 **Project:** [Add your StudentHub repository link here]
-
----
-
-### 5. 🧪 TestPro – Manual & Automation Testing Portfolio
-
-A QA portfolio project demonstrating manual testing and Selenium automation on a practice e-commerce website.
-
-**Technologies:** Java, Selenium WebDriver, TestNG, Maven.
-
-**Key Features:**
-- Manual test plan and test cases.
-- Defect reporting.
-- Selenium automation.
-- Page Object Model.
-- TestNG test execution.
-
-🔗 **Project:** [Add your TestPro repository link here]
-
----
-
-## 🏅 Certifications & Learning
-
-- Machine Learning and AI
-- Optimizers in Neural Networks
-- GitHub Copilot Fundamentals
-- Python 101 for Data Science
-- AI Fundamentals – IBM SkillsBuild
-- Data Science
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Krithikadp759&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krithikadp759&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Krithikadp759&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
+- 🎓 Graduate in Artificial Intelligence & Machine Learning.
+- 💻 Developing full-stack applications using Java and modern web technologies.
+- 🧪 Interested in Manual Testing, Automation Testing, and API Testing.
+- 🐍 Exploring Python development and AI/ML applications.
+- 📊 Interested in Data Analytics and Data Science.
+- 🚀 Focused on building practical projects and strengthening technical skills.
+- 🤝 Open to entry-level opportunities, internships, and fresher positions.
 
 ---
 
 ## 🎯 Career Interests
 
-- Artificial Intelligence Engineer
-- Machine Learning Engineer
-- Python Developer
-- Software Engineer
-- Java Full Stack Developer
+I am open to entry-level opportunities across these domains:
+
+| Domain | Target Roles |
+|---|---|
+| 🧪 QA & Software Testing | QA Engineer, Manual Tester, Automation Tester, QA Analyst, API Tester |
+| ☕ Java & Software Development | Java Developer, Junior Software Engineer, Associate Software Engineer |
+| 🐍 Python & Backend Development | Python Developer, Backend Developer, API Developer |
+| 🤖 AI & Machine Learning | AI/ML Engineer, Junior ML Engineer, AI Developer, Data Scientist |
+| 📊 Data Analytics | Data Analyst, Junior Data Scientist, BI Analyst |
+| 💻 IT & Technical Support | Application Support Engineer, Product Support Engineer, Graduate Engineer Trainee |
+
+**Currently interested in:** Fresher roles, Graduate Engineer Trainee positions, internships, and junior-level opportunities.
 
 ---
 
-## 📫 Let's Connect
+## 🛠️ Technical Skills
 
+### Programming Languages
 <p>
-  <a href="mailto:dpkrithika859@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/Krithikadp759">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=java,python,js" />
+</p>
+
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite" />
+</p>
+
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,flask" />
+</p>
+
+### Database
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+### Testing & Automation
+<p>
+  <img src="https://img.shields.io/badge/Manual%20Testing-Quality%20Assurance-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Selenium-Automation-green?style=for-the-badge&logo=selenium&logoColor=white" />
+  <img src="https://img.shields.io/badge/TestNG-Testing-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/API%20Testing-Postman-orange?style=for-the-badge&logo=postman&logoColor=white" />
+</p>
+
+### Tools & Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,maven,postman" />
 </p>
 
 ---
 
-<p align="center">
-  <b>💡 Learn Continuously | Build Consistently | Innovate with AI</b>
-</p>
+## 🚀 Featured Projects
 
-<p align="center">
-  Thanks for visiting my GitHub profile! ⭐
-</p>
+### 1. StudentHub – Student Management System
 
+**Java Full Stack Development Project**
 
+A full-stack web application designed to manage student information through CRUD operations.
+
+**Technologies:**
+- Java 17
+- Spring Boot
+- Spring Data JPA
+- MySQL
+- React
+- Vite
+- Axios
+
+**Key Features:**
+- Add and manage student records.
+- View student details.
+- Edit existing student information.
+- Search student records.
+- Database integration.
+
+🔗 **GitHub Repository:** [Add your StudentHub repository URL here]
+
+---
+
+### 2. TestPro – Manual & Automation Testing Portfolio
+
+**Software Quality Assurance Project**
+
+A QA portfolio project focused on testing the shopping workflow of the SauceDemo practice website.
+
+**Technologies:**
+- Selenium WebDriver
+- Java
+- TestNG
+- Maven
+- Manual Testing
+
+**Key Features:**
+- Manual test plan and test scenarios.
+- Detailed test cases.
+- Defect reporting documentation.
+- Automated login testing.
+- Page Object Model (POM).
+- Regression and functional testing.
+
+🔗 **GitHub Repository:** [Add your TestPro repository URL here]
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Krithikadp759&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krithikadp759&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=Krithikadp759&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Java and Spring Boot.
+- Full Stack Web Development.
+- Selenium Automation Testing.
+- API Testing and SQL.
+- Python Programming.
+- Artificial Intelligence and Machine Learning.
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/Krithikadp759">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:YOUR_EMAIL@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ "Learning continuously, building consistently, and growing professionally."
+
+**Thank you for visiting my GitHub profile!**
+
+</div>
 
 
