@@ -1,10 +1,10 @@
 
 # Hi, I'm Krithika D P 👋
 
-### AI & Machine Learning Graduate | Java Full Stack Development | Python | QA Automation
+### AI & Machine Learning Graduate | Java Full Stack Developer | Python Developer | QA Automation Enthusiast
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Building+Practical+Software+Solutions;Java+%7C+Python+%7C+Full+Stack+Development;Exploring+AI+%26+Machine+Learning;Software+Testing+%26+Automation" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=AI+%26+Machine+Learning+Graduate;Java+%26+Python+Developer;Full+Stack+Application+Development;Software+Testing+%26+Automation;Building+Practical+Technology+Solutions" alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -23,17 +23,17 @@
 
 ## 👩‍💻 About Me
 
-I am an **Artificial Intelligence and Machine Learning graduate** interested in software engineering, full-stack application development, quality assurance, and intelligent technology solutions.
+I am an **Artificial Intelligence and Machine Learning graduate** passionate about software development, intelligent applications, and quality engineering.
 
-I enjoy transforming ideas into practical applications, writing clean code, solving technical problems, and continuously learning modern development tools.
+I enjoy building practical applications, exploring modern technologies, solving programming problems, and continuously improving my technical skills.
 
-- 🎓 Background in Artificial Intelligence and Machine Learning.
-- 💻 Working with Java and Python.
-- 🌐 Building full-stack applications using Spring Boot and React.
-- 🧪 Developing skills in Manual and Automation Testing.
-- 🤖 Interested in Machine Learning and Computer Vision.
-- 🚀 Building hands-on projects to strengthen my technical skills.
-- 🎯 Open to entry-level positions and internship opportunities.
+- 🎓 B.E. in Artificial Intelligence and Machine Learning.
+- 💻 Programming experience with Java and Python.
+- 🌐 Interested in Full Stack Development using Spring Boot and React.
+- 🧪 Exploring Manual Testing and Selenium Automation.
+- 🤖 Interested in Machine Learning, Deep Learning, and Computer Vision.
+- 🚀 Building hands-on projects to solve real-world problems.
+- 🎯 Open to entry-level positions, internships, and junior opportunities.
 
 ---
 
@@ -42,36 +42,30 @@ I enjoy transforming ideas into practical applications, writing clean code, solv
 ### Programming Languages
 
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://skillicons.dev/icons?i=java,python,js" alt="Java, Python, JavaScript"/>
 </p>
 
 ### Frontend Development
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite" alt="HTML, CSS, React, Vite"/>
 </p>
 
 ### Backend Development
 
 <p>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+  <img src="https://skillicons.dev/icons?i=spring,flask" alt="Spring Boot and Flask"/>
 </p>
 
-### Database and API Tools
+### Database and API
 
 <p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://skillicons.dev/icons?i=mysql,postman" alt="MySQL and Postman"/>
 </p>
 
 - Spring Data JPA
-- REST API Integration
+- REST API Development
+- Database Integration
 
 ### Software Testing and Automation
 
@@ -91,70 +85,168 @@ I enjoy transforming ideas into practical applications, writing clean code, solv
 ### AI and Machine Learning
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn" alt="TensorFlow, OpenCV, Scikit-learn"/>
 </p>
 
-### Development Tools
+- Machine Learning
+- Deep Learning Fundamentals
+- Data Preprocessing
+- Computer Vision
+- Model Evaluation
+
+### Tools and Platforms
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea" alt="Git, GitHub, VS Code, IntelliJ IDEA"/>
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. StudentHub – Student Management System
+### 1. 🎓 StudentHub – Student Management System
 
-**Full Stack Development | Java | Spring Boot | React | MySQL**
+**Category:** Full Stack Development
 
-A full-stack CRUD application designed to manage student records through an interactive web interface.
+**Technologies:** Java 17, Spring Boot, Spring Data JPA, MySQL, React, Vite, Axios.
+
+A full-stack CRUD application developed to manage student information through an interactive web interface.
 
 **Key Features**
 - Create, view, update, and delete student records.
 - Search student information.
-- REST API integration.
+- REST API integration between frontend and backend.
 - MySQL database connectivity.
-- Interactive frontend built with React and Vite.
-
-**Tech Stack:** Java 17, Spring Boot, Spring Data JPA, MySQL, React, Vite, Axios.
+- Interactive frontend using React and Vite.
 
 <p>
   <a href="https://github.com/Krithikadp759/student-management-system">
-    <img src="https://img.shields.io/badge/Explore%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore StudentHub"/>
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="View StudentHub"/>
   </a>
 </p>
 
 ---
 
-### 2. TestPro – Manual and Automation Testing Portfolio
+### 2. 🧪 TestPro – Manual and Automation Testing Portfolio
 
-**Software Testing | Java | Selenium | TestNG | Maven**
+**Category:** Software Quality Assurance
 
-A QA portfolio project focused on testing e-commerce workflows using manual testing and Selenium automation.
+**Technologies:** Java, Selenium WebDriver, TestNG, Maven.
+
+A QA portfolio project focused on validating e-commerce workflows through manual testing and browser automation on the SauceDemo practice application.
 
 **Key Features**
-- Manual test scenarios and test cases.
-- Automated browser testing.
-- Page Object Model (POM) architecture.
+- Manual test plan and test scenarios.
+- Test case design and defect reporting.
+- Selenium WebDriver automation.
+- Page Object Model architecture.
 - Login and product workflow validation.
 - Test execution using TestNG and Maven.
 
-**Tech Stack:** Java, Selenium WebDriver, TestNG, Maven.
+<p>
+  <a href="https://github.com/Krithikadp759?tab=repositories">
+    <img src="https://img.shields.io/badge/BROWSE%20MY%20REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories"/>
+  </a>
+</p>
 
-<!-- Add your actual TestPro repository URL here when available. -->
+---
+
+### 3. 🍽️ Smart Plate – AI-Driven Nutrition and Allergy Detection
+
+**Category:** Artificial Intelligence / Deep Learning
+
+**Technologies:** Python, TensorFlow, Keras, CNN, OpenCV, Streamlit.
+
+An AI-powered application designed to analyze food images and provide nutritional and allergy-related insights.
+
+**Key Features**
+- Food recognition using deep learning.
+- Nutritional analysis.
+- Allergy-related detection.
+- Image processing.
+- Interactive Streamlit interface.
+
+<p>
+  <a href="https://github.com/Krithikadp759?tab=repositories">
+    <img src="https://img.shields.io/badge/BROWSE%20MY%20REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories"/>
+  </a>
+</p>
+
+---
+
+### 4. 🛡️ Smart Surveillance Software
+
+**Category:** Computer Vision / Artificial Intelligence
+
+**Technologies:** Python, OpenCV, Dlib, NumPy, HOG, SVM, ResNet-34, DistilBERT.
+
+An intelligent surveillance application combining computer vision and AI techniques for automated monitoring.
+
+**Key Features**
+- Face recognition.
+- Intelligent video monitoring.
+- Computer vision-based detection.
+- Chatbot integration.
+- Automated analysis.
+
+<p>
+  <a href="https://github.com/Krithikadp759?tab=repositories">
+    <img src="https://img.shields.io/badge/BROWSE%20MY%20REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories"/>
+  </a>
+</p>
+
+---
+
+### 5. 💻 Laptop Price Prediction Web Application
+
+**Category:** Machine Learning / Web Development
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Flask, HTML, CSS, JavaScript.
+
+A machine learning web application designed to predict laptop prices based on product specifications.
+
+**Key Features**
+- Data preprocessing.
+- Machine learning-based prediction.
+- Random Forest regression.
+- Model evaluation.
+- Flask-based web application.
+
+<p>
+  <a href="https://github.com/Krithikadp759?tab=repositories">
+    <img src="https://img.shields.io/badge/BROWSE%20MY%20REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories"/>
+  </a>
+</p>
+
+---
+
+## 📂 Other Public Repositories
+
+Some additional repositories and learning work:
+
+| Repository | Description | Link |
+|---|---|---|
+| ML-exp-1 | Machine Learning experiment | [View Repository](https://github.com/Krithikadp759/ML-exp-1) |
+| ML-exp-no-1 | Machine Learning notebooks | [View Repository](https://github.com/Krithikadp759/ML-exp-no-1) |
+| Myfirstwebpage | HTML and frontend learning | [View Repository](https://github.com/Krithikadp759/Myfirstwebpage) |
+| CompleteReactCode | React components, props, state, routing and Redux | [View Repository](https://github.com/Krithikadp759/CompleteReactCode) |
+
+---
+
+## 🏆 Certifications and Learning
+
+- Machine Learning and AI
+- Optimizers in Neural Networks
+- GitHub Copilot Fundamentals
+- Python 101 for Data Science
+- AI Fundamentals – IBM SkillsBuild
+- Data Science
 
 ---
 
 ## 💼 Career Interests
 
-I am interested in starting my professional career in the following areas:
+I am actively interested in entry-level opportunities and internships in:
 
 - Software Developer / Software Engineer
 - Java Developer
@@ -163,6 +255,7 @@ I am interested in starting my professional career in the following areas:
 - QA Engineer / Software Tester
 - Automation Test Engineer
 - Junior AI/ML Engineer
+- Machine Learning Engineer
 
 ---
 
@@ -179,22 +272,32 @@ I am interested in starting my professional career in the following areas:
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
-I am open to connecting with developers, recruiters, and technology professionals. Feel free to reach out!
+I am always interested in connecting with developers, recruiters, and technology professionals. Feel free to reach out!
 
 <p align="center">
-  <a href="https://github.com/Krithikadp759">GitHub</a> •
-  <a href="https://www.linkedin.com/in/krithika-d-p-850123257/">LinkedIn</a> •
-  <a href="mailto:dpkrithika859@gmail.com">Email</a>
+  <a href="https://github.com/Krithikadp759">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/krithika-d-p-850123257/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:dpkrithika859@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </p>
 
 <p align="center">
-  <b>Open to Entry-Level Opportunities | Internships | Software Development | QA Automation | AI/ML</b>
+  <b>Open to Internships | Entry-Level Roles | Software Development | QA Automation | AI/ML</b>
 </p>
 
 <p align="center">
-  <i>"Learn continuously. Build consistently. Improve every day."</i>
+  <i>"Learn continuously. Build consistently. Solve real-world problems."</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile!
 </p>
 
 
