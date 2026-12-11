@@ -1,26 +1,39 @@
+
 # Hi, I'm Krithika D P 👋
 
-### AI & Machine Learning Graduate | Java Full Stack Developer | Python Developer | QA Automation Enthusiast
+### AI & Machine Learning Graduate | Java Full Stack Development | Python | QA Automation
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Building+Practical+Software+Solutions;Java+%7C+Python+%7C+Full+Stack+Development;Exploring+AI+%26+Machine+Learning;Software+Testing+%26+Automation](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=800\&lines=Building+Practical+Software+Solutions;Java+%7C+Python+%7C+Full+Stack+Development;Exploring+AI+%26+Machine+Learning;Software+Testing+%26+Automation)" alt="Typing SVG" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Building+Practical+Software+Solutions;Java+%7C+Python+%7C+Full+Stack+Development;Exploring+AI+%26+Machine+Learning;Software+Testing+%26+Automation" alt="Typing SVG"/>
+</p>
 
-\<p align="center">   \<a href="[https://github.com/Krithikadp759](https://github.com/Krithikadp759)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/krithika-d-p-850123257/](https://www.linkedin.com/in/krithika-d-p-850123257/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:dpkrithika859\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/Krithikadp759">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/krithika-d-p-850123257/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:dpkrithika859@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 ---
 
 ## 👩‍💻 About Me
 
-I'm an **Artificial Intelligence and Machine Learning graduate** with an interest in building reliable software applications, developing full-stack solutions, and exploring intelligent technologies.
+I am an **Artificial Intelligence and Machine Learning graduate** interested in software engineering, full-stack application development, quality assurance, and intelligent technology solutions.
 
-I enjoy learning new technologies, solving programming problems, developing practical projects, and improving software quality through testing.
+I enjoy transforming ideas into practical applications, writing clean code, solving technical problems, and continuously learning modern development tools.
 
-- 🎓 Graduate in Artificial Intelligence & Machine Learning.
-- 💻 Interested in Java, Python, and Full Stack Development.
-- 🌐 Learning and building applications using Spring Boot and React.
-- 🧪 Exploring Manual Testing and Selenium Automation.
+- 🎓 Background in Artificial Intelligence and Machine Learning.
+- 💻 Working with Java and Python.
+- 🌐 Building full-stack applications using Spring Boot and React.
+- 🧪 Developing skills in Manual and Automation Testing.
 - 🤖 Interested in Machine Learning and Computer Vision.
-- 🌱 Continuously improving my technical and problem-solving skills.
-- 🎯 Open to entry-level roles, internships, and junior opportunities.
+- 🚀 Building hands-on projects to strengthen my technical skills.
+- 🎯 Open to entry-level positions and internship opportunities.
 
 ---
 
@@ -28,39 +41,45 @@ I enjoy learning new technologies, solving programming problems, developing prac
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,js](https://skillicons.dev/icons?i=java,python,js)" alt="Programming Languages"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+</p>
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,vite](https://skillicons.dev/icons?i=html,css,react,vite)" alt="Frontend Technologies"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+</p>
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,flask](https://skillicons.dev/icons?i=spring,flask)" alt="Backend Technologies"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+</p>
 
-### Database & API
+### Database and API Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postman](https://skillicons.dev/icons?i=mysql,postman)" alt="Database and API Tools"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+</p>
 
-- REST API Development
 - Spring Data JPA
-- Database Operations
+- REST API Integration
 
-### Software Testing & Automation
+### Software Testing and Automation
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge\&logo=selenium\&logoColor=white)" alt="Selenium"/>
-&#x20; \<img src="[https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge](https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge)" alt="TestNG"/>
-&#x20; \<img src="[https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge\&logo=apachemaven\&logoColor=white)" alt="Maven"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium"/>
+  <img src="https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge" alt="TestNG"/>
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
+</p>
 
 - Manual Testing
 - Test Case Design
@@ -69,71 +88,73 @@ I enjoy learning new technologies, solving programming problems, developing prac
 - Selenium WebDriver
 - Page Object Model (POM)
 
-### AI & Machine Learning
+### AI and Machine Learning
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,opencv,sklearn](https://skillicons.dev/icons?i=tensorflow,opencv,sklearn)" alt="AI and Machine Learning"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+</p>
 
-- Machine Learning Fundamentals
-- Data Preprocessing
-- Computer Vision Fundamentals
+### Development Tools
 
-### Tools & Platforms
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea](https://skillicons.dev/icons?i=git,github,vscode,idea)" alt="Development Tools"/>
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA"/>
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🎓 StudentHub – Student Management System
+### 1. StudentHub – Student Management System
 
-**Java | Spring Boot | React | MySQL**
+**Full Stack Development | Java | Spring Boot | React | MySQL**
 
-A full-stack student management application that provides an interactive interface for managing student records.
+A full-stack CRUD application designed to manage student records through an interactive web interface.
 
 **Key Features**
-
 - Create, view, update, and delete student records.
 - Search student information.
-- REST API integration between frontend and backend.
-- Database integration using MySQL.
-- Responsive frontend using React and Vite.
+- REST API integration.
+- MySQL database connectivity.
+- Interactive frontend built with React and Vite.
 
-**Technologies:** Java 17, Spring Boot, Spring Data JPA, MySQL, React, Vite, Axios.
+**Tech Stack:** Java 17, Spring Boot, Spring Data JPA, MySQL, React, Vite, Axios.
 
-\<p>
-&#x20; \<a href="[https://github.com/Krithikadp759/student-management-system](https://github.com/Krithikadp759/student-management-system)">
-&#x20;   \<img src="[https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20PROJECT-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="View StudentHub Project"/>
-&#x20; \</a>
-\</p>
+<p>
+  <a href="https://github.com/Krithikadp759/student-management-system">
+    <img src="https://img.shields.io/badge/Explore%20Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore StudentHub"/>
+  </a>
+</p>
 
 ---
 
-### 🧪 TestPro – Manual & Automation Testing Portfolio
+### 2. TestPro – Manual and Automation Testing Portfolio
 
-**Java | Selenium WebDriver | TestNG | Maven**
+**Software Testing | Java | Selenium | TestNG | Maven**
 
-A QA testing portfolio project focused on validating e-commerce workflows through manual testing and browser automation.
+A QA portfolio project focused on testing e-commerce workflows using manual testing and Selenium automation.
 
 **Key Features**
-
 - Manual test scenarios and test cases.
 - Automated browser testing.
-- Page Object Model architecture.
+- Page Object Model (POM) architecture.
 - Login and product workflow validation.
 - Test execution using TestNG and Maven.
 
-**Technologies:** Java, Selenium WebDriver, TestNG, Maven.
+**Tech Stack:** Java, Selenium WebDriver, TestNG, Maven.
+
+<!-- Add your actual TestPro repository URL here when available. -->
 
 ---
 
 ## 💼 Career Interests
 
-I am actively interested in entry-level opportunities and internships in:
+I am interested in starting my professional career in the following areas:
 
 - Software Developer / Software Engineer
 - Java Developer
@@ -147,44 +168,33 @@ I am actively interested in entry-level opportunities and internships in:
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Krithikadp759&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Krithikadp759\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics"/>
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Krithikadp759&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Krithikadp759\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/>
-\</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Krithikadp759&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krithikadp759&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Krithikadp759&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Krithikadp759\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/>
-\</p>
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, learning from experienced professionals, and exploring new career opportunities.
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/Krithikadp759](https://github.com/Krithikadp759)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/krithika-d-p-850123257/](https://www.linkedin.com/in/krithika-d-p-850123257/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:dpkrithika859\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; \<b>Open to Software Development | Java/Python Development | QA Automation | AI/ML Opportunities\</b>
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Krithikadp759&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Learn continuously. Build consistently. Improve every day."\</i>
-\</p>
+## 🤝 Connect With Me
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my GitHub profile!
-\</p>
+I am open to connecting with developers, recruiters, and technology professionals. Feel free to reach out!
+
+<p align="center">
+  <a href="https://github.com/Krithikadp759">GitHub</a> •
+  <a href="https://www.linkedin.com/in/krithika-d-p-850123257/">LinkedIn</a> •
+  <a href="mailto:dpkrithika859@gmail.com">Email</a>
+</p>
+
+<p align="center">
+  <b>Open to Entry-Level Opportunities | Internships | Software Development | QA Automation | AI/ML</b>
+</p>
+
+<p align="center">
+  <i>"Learn continuously. Build consistently. Improve every day."</i>
+</p>
+
 
