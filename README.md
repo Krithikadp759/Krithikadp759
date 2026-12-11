@@ -1,7 +1,4 @@
 
-<!-- ========================================= -->
-<!--           KRITHIKA'S GITHUB PROFILE       -->
-<!-- ========================================= -->
 
 <h1 align="center">Hi, I'm Krithika D P 👋</h1>
 
@@ -11,7 +8,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=AI+%26+Machine+Learning+Graduate;Java+Full+Stack+Developer;Python+Developer;Software+Testing+%26+Automation;Building+Practical+Real-World+Projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=850&lines=AI+%26+Machine+Learning+Graduate;Java+Full+Stack+Developer;Python+Developer;Software+Testing+%26+Automation;Building+Practical+Real-World+Projects" alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -31,61 +28,66 @@
 ## 👩‍💻 About Me
 
 - 🎓 Artificial Intelligence and Machine Learning graduate.
-- 💻 Interested in building practical and user-friendly software applications.
-- 🚀 Developing skills in Java Full Stack Development and Python.
+- 💻 Interested in developing practical and user-friendly software applications.
+- 🚀 Learning and building projects using Java Full Stack Development and Python.
 - 🧪 Passionate about software quality, manual testing, and test automation.
-- 🤖 Interested in Artificial Intelligence, Machine Learning, and intelligent applications.
-- 📚 Continuously learning new technologies and improving my development skills.
-- 🎯 Actively looking for entry-level opportunities and internships in software development, QA, and AI/ML.
+- 🤖 Interested in Artificial Intelligence and Machine Learning applications.
+- 📚 Continuously learning new technologies and improving my technical skills.
+- 🎯 Actively looking for entry-level opportunities and internships in Software Development, QA Testing, and AI/ML.
 
 ---
 
 ## 🛠️ Technical Skills
 
 ### Programming Languages
+
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
 </p>
 
 ### Java Full Stack Development
+
 <p>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Axios-671DDF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" alt="REST API"/>
+  <img src="https://img.shields.io/badge/Axios-671DDF?style=for-the-badge" alt="Axios"/>
 </p>
 
 ### AI & Machine Learning
+
 <p>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
 </p>
 
 ### Software Testing & Automation
+
 <p>
-  <img src="https://img.shields.io/badge/Manual_Testing-007ACC?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Manual_Testing-007ACC?style=for-the-badge" alt="Manual Testing"/>
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium"/>
+  <img src="https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge" alt="TestNG"/>
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
 </p>
 
 ### Tools & Platforms
+
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA"/>
 </p>
 
 ---
@@ -94,7 +96,7 @@
 
 ### 1. StudentHub – Student Management System
 
-A full-stack CRUD application developed using Java and React to manage student records.
+A full-stack CRUD application built to manage student records using Java and React.
 
 **Technologies:** Java 17, Spring Boot, Spring Data JPA, MySQL, React, Vite, Axios.
 
@@ -107,7 +109,7 @@ A full-stack CRUD application developed using Java and React to manage student r
 
 <p>
   <a href="https://github.com/Krithikadp759/student-management-system">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="View StudentHub"/>
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="View StudentHub Project"/>
   </a>
 </p>
 
@@ -128,7 +130,7 @@ A QA portfolio project demonstrating manual testing and Selenium automation on a
 
 <p>
   <a href="https://github.com/Krithikadp759/qualityforge-ecommerce-test-automation">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="View QualityForge"/>
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="View QualityForge Project"/>
   </a>
 </p>
 
@@ -142,7 +144,7 @@ An AI-powered document agent project focused on intelligent document processing 
 
 <p>
   <a href="https://github.com/Krithikadp759/DecisionOpt-AI-Document-Agent">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="View DecisionOpt AI"/>
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="View DecisionOpt AI Project"/>
   </a>
 </p>
 
@@ -214,19 +216,30 @@ I am open to entry-level opportunities, internships, and fresher roles in:
 - AI/ML Engineer
 - Machine Learning Engineer
 
-I am eager to contribute to real-world projects, learn from experienced professionals, and grow as a technology professional.
+I am eager to contribute to real-world projects, collaborate with development teams, and continuously grow as a technology professional.
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Krithikadp759&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krithikadp759&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Krithikadp759&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="GitHub Stats"
+    height="180"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krithikadp759&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+    height="180"
+  />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Krithikadp759&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img
+    src="https://streak-stats.demolab.com?user=Krithikadp759&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
 </p>
 
 ---
@@ -235,13 +248,13 @@ I am eager to contribute to real-world projects, learn from experienced professi
 
 <p align="center">
   <a href="https://github.com/Krithikadp759">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://www.linkedin.com/in/krithika-d-p-850123257/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:dpkrithika859@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
