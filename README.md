@@ -1,181 +1,154 @@
 
-<!-- PROFILE README FOR KRITHIKADP759 -->
+# Hi, I'm Krithika D P 👋
 
-<h1 align="center">Hi 👋, I'm Krithika D P</h1>
+### 2026 B.E. Artificial Intelligence and Machine Learning Graduate | Java & Python Developer | QA Engineer | AI/ML Enthusiast
 
-<h3 align="center">
-2026 B.E. Artificial Intelligence & Machine Learning Graduate |
-Java & Python Developer | QA Engineer
-</h3>
+I'm a 2026 graduate in Artificial Intelligence and Machine Learning, passionate about building software applications, developing AI-powered solutions, and ensuring software quality through testing.
 
-<p align="center">
-  <a href="https://github.com/Krithikadp759">
-    <img src="https://komarev.com/ghpvc/?username=Krithikadp759&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
-  </a>
-</p>
+I have hands-on experience with Java, Python, web development, machine learning, Generative AI, and software testing. I enjoy solving practical problems, learning new technologies, and building projects that combine development and innovation.
 
-<p align="center">
-  <a href="https://github.com/Krithikadp759">
-    <img src="https://img.shields.io/badge/GitHub-Krithikadp759-black?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/krithika-d-p-850123257/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://krithika-ai-soul.lovable.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=googlechrome" />
-  </a>
-</p>
+I'm actively looking for **Fresher / Entry-Level opportunities** in Software Development, Python Development, QA Engineering, AI/ML, and Generative AI.
 
 ---
 
-## 👩‍💻 About Me
+## 🚀 About Me
 
-I'm a 2026 B.E. graduate in Artificial Intelligence and Machine Learning, passionate about building practical software applications, developing intelligent solutions, and ensuring software quality.
-
-- 🎓 B.E. in Artificial Intelligence & Machine Learning (2026).
-- 💻 Interested in Java Development, Python Development and Software Engineering.
-- 🧪 Interested in Manual Testing, Automation Testing and Quality Assurance.
-- 🤖 Exploring Artificial Intelligence, Machine Learning and Generative AI.
-- 🔧 Experienced in developing academic and personal projects using modern technologies.
-- 📚 Continuously improving my problem-solving, programming and technical skills.
-- 🎯 Open to full-time fresher opportunities and suitable internships.
+- 🎓 B.E. in Artificial Intelligence and Machine Learning – 2026 Graduate
+- 💻 Interested in Software Development, QA & Software Testing, AI/ML and Generative AI.
+- 🌱 Currently strengthening Java, Python, SQL, Automation Testing and Full Stack Development.
+- 🤖 Exploring Retrieval-Augmented Generation (RAG), LLMs and AI-powered applications.
+- 🧪 Interested in Manual Testing, Automation Testing, Selenium and API Testing.
+- 📍 Based in Mangalore, Karnataka, India.
+- 💼 Open to Fresher / Entry-Level opportunities.
 
 ---
 
 ## 🛠️ Technical Skills
 
 ### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,js,html,css" />
-</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### Frameworks & Development
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,flask,django,react,bootstrap" />
-</p>
+### Web Development
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
-### Database & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,postman" />
-</p>
+### AI / Machine Learning / Generative AI
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector_DB-5B47FB?style=for-the-badge)
 
-### AI / Machine Learning & Data Science
-
-- NumPy, Pandas, Matplotlib, Seaborn
-- Scikit-learn
-- TensorFlow and Keras
-- OpenCV
-- Natural Language Processing (NLP)
-- LangChain and Retrieval-Augmented Generation (RAG)
-- Streamlit
-- Google Colab and Jupyter Notebook
-
-### Software Testing & QA
+### Software Testing
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![TestNG](https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 - Manual Testing
 - Automation Testing
-- Selenium WebDriver
-- TestNG and Maven
 - SDLC and STLC
-- Test Case Design and Execution
-- Functional, Regression and Integration Testing
-- API Testing and Database Testing
-- Defect Reporting and Tracking
-- Page Object Model (POM)
+- Test Case Design
+- Functional and Regression Testing
+- API Testing
+- Bug Reporting and Defect Tracking
+
+### Databases & Tools
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
+## 💻 Featured Projects
 
-### 1. StudentHub – Student Management System
-
-**Tech Stack:** Java, Spring Boot, React, MySQL, REST APIs
-
-- Developed a full-stack student management application.
-- Implemented CRUD operations and student management functionalities.
-- Integrated Spring Boot backend with MySQL.
-- Built a React-based frontend for managing student records.
-
-🔗 [View Repository](https://github.com/Krithikadp759/student-management-system)
-
----
-
-### 2. QualityForge – E-commerce Test Automation
-
-**Tech Stack:** Java, Selenium WebDriver, TestNG, Maven, ExtentReports
-
-- Developed an automated testing framework for an e-commerce application.
-- Implemented Page Object Model (POM).
-- Created reusable test scripts for application functionality.
-- Integrated test execution reporting using ExtentReports.
-
-🔗 [View Repository](https://github.com/Krithikadp759/qualityforge-ecommerce-test-automation)
-
----
-
-### 3. DecisionOpt – AI Document Agent
-
-**Tech Stack:** Python, Streamlit, LangChain, ChromaDB, Ollama
+### 1. DecisionOpt – AI Document Agent
+**Technologies:** Python, Streamlit, LangChain, Ollama, ChromaDB, RAG
 
 - Developed an AI-powered document question-answering application.
-- Implemented Retrieval-Augmented Generation (RAG).
-- Used ChromaDB for vector storage and semantic retrieval.
-- Integrated local language models using Ollama.
+- Supports PDF and TXT document uploads.
+- Implemented document chunking, vector embeddings and semantic search.
+- Integrated locally hosted LLMs using Ollama.
+- Retrieves relevant document passages to generate context-aware answers.
 
-🔗 [View Repository](https://github.com/Krithikadp759/DecisionOpt-AI-Document-Agent)
+🔗 [View Project](https://github.com/Krithikadp759/DecisionOpt-AI-Document-Agent)
 
----
+### 2. Student Management System
+**Technologies:** Java, Spring Boot, Spring Data JPA, MySQL, React, Vite
 
-### 4. ShopSphere – E-commerce Website
+- Developed a full-stack student management application.
+- Implemented CRUD operations for student records.
+- Built REST APIs using Spring Boot.
+- Integrated MySQL for database management.
+- Developed a React-based frontend.
 
-**Tech Stack:** HTML, CSS, JavaScript
+🔗 [View Project](https://github.com/Krithikadp759/student-management-system)
 
-- Developed a responsive e-commerce website interface.
-- Implemented product listing and shopping cart interfaces.
-- Designed checkout functionality and user-friendly layouts.
+### 3. QualityForge – E-Commerce Test Automation
+**Technologies:** Java, Selenium WebDriver, TestNG, Maven, Page Object Model
 
-🔗 [View Repository](https://github.com/Krithikadp759/ShopSphere-Ecommerce-Website)
+- Developed an e-commerce testing project using Selenium WebDriver.
+- Practiced manual testing and automated UI testing.
+- Used TestNG for test execution and organization.
+- Applied the Page Object Model design pattern.
+- Worked with test reporting using ExtentReports.
 
----
+🔗 [View Project](https://github.com/Krithikadp759/qualityforge-ecommerce-test-automation)
 
-### 5. NutriScan AI – Intelligent Nutrition Analysis
+### 4. ShopSphere – E-Commerce Website
+**Technologies:** HTML5, CSS3, JavaScript
 
-**Tech Stack:** Python, OpenCV, TensorFlow, Keras, Streamlit
+- Developed a responsive e-commerce website.
+- Implemented product search, filtering and sorting.
+- Added shopping cart and wishlist functionality.
+- Used LocalStorage to maintain cart and wishlist information.
+- Implemented checkout form validation.
 
-- Developed an AI-based food recognition application.
-- Applied CNN-based image classification.
+🔗 [View Project](https://github.com/Krithikadp759/ShopSphere-Ecommerce-Website)
+
+### 5. NutriScan AI
+**Technologies:** Python, OpenCV, TensorFlow, Keras, Streamlit
+
+- Developed an AI-based food and nutrition application.
+- Applied image processing and CNN-based classification.
 - Integrated nutrition information and allergy alerts.
 
-
-
----
+🔗 [Add your repository link]
 
 ### 6. Laptop Price Prediction & Recommendation System
+**Technologies:** Python, Flask, Pandas, NumPy, Scikit-learn, Random Forest
 
-**Tech Stack:** Python, Flask, Pandas, Scikit-learn, Random Forest
-
-- Developed a machine learning application to predict laptop prices.
-- Implemented Random Forest Regression.
-- Built Flask APIs for price prediction and laptop recommendations.
+- Developed a machine learning model for laptop price prediction.
+- Implemented a recommendation feature.
+- Built Flask APIs for prediction and recommendation.
 - Integrated a web interface using HTML, CSS and JavaScript.
 
-
+🔗 [Add your repository link]
 
 ---
 
-## 💼 Internship & Learning Experience
+## 🎓 Internship & Training
 
-**Data Science Intern – Prinston Smart Engineers**
+### Data Science Intern – Prinston Smart Engineers
+- Worked on data analysis and machine learning tasks.
+- Performed data preprocessing and exploratory data analysis.
+- Used Python, Pandas, NumPy and Scikit-learn.
 
-- Worked on data preprocessing and exploratory data analysis.
-- Applied Python, Pandas and NumPy for data manipulation.
-- Explored machine learning algorithms and prediction models.
+### Machine Learning Training – Zephyr Technologies & Solutions
+- Gained practical exposure to Machine Learning concepts.
+- Worked with Python-based data science and ML technologies.
 
-**Technical Training**
-
-- Java Full Stack Development – KodNest
-- Manual and Automation Testing
-- Machine Learning Training – Zephyr Technologies & Solutions
+### Java Full Stack Development – KodNest
+- Learning Java Full Stack Development.
+- Strengthening programming, backend development and software testing skills.
 
 ---
 
@@ -191,21 +164,29 @@ I'm a 2026 B.E. graduate in Artificial Intelligence and Machine Learning, passio
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Krithikadp759&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krithikadp759&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Krithikadp759&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krithikadp759&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 </p>
 
+## 🔥 GitHub Contribution Streak
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Krithikadp759&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=Krithikadp759&theme=tokyonight&hide_border=true" />
+</p>
+
+## 📈 Contribution Activity Graph
+
+<p align="center">
+  <a href="https://github.com/Krithikadp759">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Krithikadp759&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  </a>
 </p>
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
-I'm always interested in connecting with developers, recruiters and technology professionals.
-
-<p align="center">
+<p align="left">
   <a href="https://www.linkedin.com/in/krithika-d-p-850123257/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
@@ -213,14 +194,13 @@ I'm always interested in connecting with developers, recruiters and technology p
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
   </a>
   <a href="https://krithika-ai-soul.lovable.app">
-    <img src="https://img.shields.io/badge/Portfolio-Explore-purple?style=for-the-badge&logo=googlechrome" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge" />
   </a>
 </p>
 
-<p align="center">
-  ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
-</p>
+---
 
+⭐ *Thanks for visiting my GitHub profile! Feel free to explore my repositories and connect with me.*
 
 
 
