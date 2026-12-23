@@ -1,5 +1,4 @@
 
-
 <!-- PROFILE README FOR KRITHIKADP759 -->
 
 <h1 align="center">Hi 👋, I'm Krithika D P</h1>
@@ -147,7 +146,7 @@ I'm a 2026 B.E. graduate in Artificial Intelligence and Machine Learning, passio
 - Applied CNN-based image classification.
 - Integrated nutrition information and allergy alerts.
 
-🔗 [Add your NutriScan AI repository link here]
+
 
 ---
 
@@ -160,7 +159,7 @@ I'm a 2026 B.E. graduate in Artificial Intelligence and Machine Learning, passio
 - Built Flask APIs for price prediction and laptop recommendations.
 - Integrated a web interface using HTML, CSS and JavaScript.
 
-🔗 [Add your Laptop Price Prediction repository link here]
+
 
 ---
 
@@ -221,6 +220,8 @@ I'm always interested in connecting with developers, recruiters and technology p
 <p align="center">
   ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
 </p>
+
+
 
 
 
