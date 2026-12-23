@@ -1,221 +1,225 @@
 
 
+<!-- PROFILE README FOR KRITHIKADP759 -->
+
 <h1 align="center">Hi 👋, I'm Krithika D P</h1>
 
-<h3 align="center">2026 AIML Graduate | Software Developer | QA Engineer | AI/ML Enthusiast</h3>
+<h3 align="center">
+2026 B.E. Artificial Intelligence & Machine Learning Graduate |
+Java & Python Developer | QA Engineer
+</h3>
 
 <p align="center">
   <a href="https://github.com/Krithikadp759">
-    <img src="https://komarev.com/ghpvc/?username=Krithikadp759&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=Krithikadp759&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
   </a>
 </p>
 
 <p align="center">
-  <b>Building | Learning | Testing | Innovating</b>
+  <a href="https://github.com/Krithikadp759">
+    <img src="https://img.shields.io/badge/GitHub-Krithikadp759-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/krithika-d-p-850123257/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://krithika-ai-soul.lovable.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=googlechrome" />
+  </a>
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 2026 graduate in Artificial Intelligence and Machine Learning.
-- 💻 Interested in Software Development, Quality Assurance and AI/ML.
-- 🚀 Skilled in Java, Python, SQL and Full Stack Development fundamentals.
-- 🧪 Interested in Manual Testing, Automation Testing and Software Quality.
-- 🤖 Experienced in developing Machine Learning and Computer Vision projects.
-- 🌱 Continuously improving my technical and problem-solving skills.
-- 💼 Open to entry-level and full-time opportunities.
+I'm a 2026 B.E. graduate in Artificial Intelligence and Machine Learning, passionate about building practical software applications, developing intelligent solutions, and ensuring software quality.
+
+- 🎓 B.E. in Artificial Intelligence & Machine Learning (2026).
+- 💻 Interested in Java Development, Python Development and Software Engineering.
+- 🧪 Interested in Manual Testing, Automation Testing and Quality Assurance.
+- 🤖 Exploring Artificial Intelligence, Machine Learning and Generative AI.
+- 🔧 Experienced in developing academic and personal projects using modern technologies.
+- 📚 Continuously improving my problem-solving, programming and technical skills.
+- 🎯 Open to full-time fresher opportunities and suitable internships.
 
 ---
 
 ## 🛠️ Technical Skills
 
 ### Programming Languages
-
 <p>
   <img src="https://skillicons.dev/icons?i=java,python,js,html,css" />
 </p>
 
-### Development & Frameworks
-
+### Frameworks & Development
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,flask,django,mysql,git,github" />
+  <img src="https://skillicons.dev/icons?i=spring,flask,django,react,bootstrap" />
 </p>
 
-- Object-Oriented Programming (OOP)
-- Data Structures and Algorithms
-- REST API Development
-- Full Stack Development Fundamentals
-
-### AI & Machine Learning
-
+### Database & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,opencv" />
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,postman" />
 </p>
 
-- NumPy, Pandas and Scikit-learn
-- Machine Learning and Deep Learning
-- Data Preprocessing and Exploratory Data Analysis
-- Computer Vision and NLP
+### AI / Machine Learning & Data Science
+
+- NumPy, Pandas, Matplotlib, Seaborn
+- Scikit-learn
 - TensorFlow and Keras
+- OpenCV
+- Natural Language Processing (NLP)
+- LangChain and Retrieval-Augmented Generation (RAG)
+- Streamlit
+- Google Colab and Jupyter Notebook
 
-### Software Testing & Quality Assurance
+### Software Testing & QA
 
 - Manual Testing
-- Functional Testing
-- Regression Testing
-- Integration Testing
-- API Testing
+- Automation Testing
+- Selenium WebDriver
+- TestNG and Maven
+- SDLC and STLC
 - Test Case Design and Execution
-- Bug Reporting and Defect Tracking
-- Selenium Automation Testing
-
-### Tools & Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,idea,pycharm,postman,git,github" />
-</p>
+- Functional, Regression and Integration Testing
+- API Testing and Database Testing
+- Defect Reporting and Tracking
+- Page Object Model (POM)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. Student Management System
+### 1. StudentHub – Student Management System
 
-**Domain:** Software Development
+**Tech Stack:** Java, Spring Boot, React, MySQL, REST APIs
 
-**Technologies:** Java, Full Stack Development
+- Developed a full-stack student management application.
+- Implemented CRUD operations and student management functionalities.
+- Integrated Spring Boot backend with MySQL.
+- Built a React-based frontend for managing student records.
 
-- Developed a student management application.
-- Focused on managing student information and related academic operations.
-- Applied programming and software development concepts.
-
-🔗 **[View Project Repository](https://github.com/Krithikadp759/student-management-system)**
+🔗 [View Repository](https://github.com/Krithikadp759/student-management-system)
 
 ---
 
 ### 2. QualityForge – E-commerce Test Automation
 
-**Domain:** Software Testing & QA Automation
+**Tech Stack:** Java, Selenium WebDriver, TestNG, Maven, ExtentReports
 
-**Technologies:** Test Automation, E-commerce Testing
+- Developed an automated testing framework for an e-commerce application.
+- Implemented Page Object Model (POM).
+- Created reusable test scripts for application functionality.
+- Integrated test execution reporting using ExtentReports.
 
-- Created an e-commerce testing project.
-- Focused on validating application functionality through structured test scenarios.
-- Demonstrates practical software testing and automation skills.
-
-🔗 **[View Project Repository](https://github.com/Krithikadp759/qualityforge-ecommerce-test-automation)**
+🔗 [View Repository](https://github.com/Krithikadp759/qualityforge-ecommerce-test-automation)
 
 ---
 
 ### 3. DecisionOpt – AI Document Agent
 
-**Domain:** Artificial Intelligence
+**Tech Stack:** Python, Streamlit, LangChain, ChromaDB, Ollama
 
-**Technologies:** Python, RAG, LangChain
+- Developed an AI-powered document question-answering application.
+- Implemented Retrieval-Augmented Generation (RAG).
+- Used ChromaDB for vector storage and semantic retrieval.
+- Integrated local language models using Ollama.
 
-- Developed an AI-based document assistant project.
-- Explored document-based information retrieval.
-- Applied concepts related to Retrieval-Augmented Generation (RAG).
-
-🔗 **[View Project Repository](https://github.com/Krithikadp759/DecisionOpt-AI-Document-Agent)**
+🔗 [View Repository](https://github.com/Krithikadp759/DecisionOpt-AI-Document-Agent)
 
 ---
 
-### 4. NutriScan AI
+### 4. ShopSphere – E-commerce Website
 
-**Domain:** Artificial Intelligence & Computer Vision
+**Tech Stack:** HTML, CSS, JavaScript
 
-**Technologies:** Python, OpenCV, TensorFlow, Keras, Streamlit
+- Developed a responsive e-commerce website interface.
+- Implemented product listing and shopping cart interfaces.
+- Designed checkout functionality and user-friendly layouts.
+
+🔗 [View Repository](https://github.com/Krithikadp759/ShopSphere-Ecommerce-Website)
+
+---
+
+### 5. NutriScan AI – Intelligent Nutrition Analysis
+
+**Tech Stack:** Python, OpenCV, TensorFlow, Keras, Streamlit
 
 - Developed an AI-based food recognition application.
-- Applied deep learning concepts for food classification.
-- Designed nutrition information and allergy alert features.
+- Applied CNN-based image classification.
+- Integrated nutrition information and allergy alerts.
+
+🔗 [Add your NutriScan AI repository link here]
 
 ---
 
-### 5. Laptop Price Prediction & Recommendation System
+### 6. Laptop Price Prediction & Recommendation System
 
-**Domain:** Machine Learning
+**Tech Stack:** Python, Flask, Pandas, Scikit-learn, Random Forest
 
-**Technologies:** Python, Flask, Pandas, NumPy, Scikit-learn
-
-- Developed a machine learning model to predict laptop prices.
+- Developed a machine learning application to predict laptop prices.
 - Implemented Random Forest Regression.
-- Built prediction and recommendation functionality using Flask.
+- Built Flask APIs for price prediction and laptop recommendations.
+- Integrated a web interface using HTML, CSS and JavaScript.
+
+🔗 [Add your Laptop Price Prediction repository link here]
 
 ---
 
-### 6. Smart Surveillance System
+## 💼 Internship & Learning Experience
 
-**Domain:** AI & Computer Vision
-
-**Technologies:** Python, OpenCV, Dlib, Machine Learning
-
-- Worked on intelligent surveillance functionality.
-- Explored face recognition and computer vision techniques.
-- Applied machine learning concepts to monitoring applications.
-
----
-
-## 💼 Internship Experience
-
-### Java Full Stack Development – KodNest
-
-- Practised Java programming and Object-Oriented Programming.
-- Worked on full stack development fundamentals.
-- Improved programming, debugging and problem-solving skills.
-
-### Data Science Intern – Prinston Smart Engineers
+**Data Science Intern – Prinston Smart Engineers**
 
 - Worked on data preprocessing and exploratory data analysis.
-- Developed machine learning prediction models.
-- Used Python, Pandas, NumPy and Scikit-learn.
+- Applied Python, Pandas and NumPy for data manipulation.
+- Explored machine learning algorithms and prediction models.
+
+**Technical Training**
+
+- Java Full Stack Development – KodNest
+- Manual and Automation Testing
+- Machine Learning Training – Zephyr Technologies & Solutions
 
 ---
 
 ## 📜 Certifications
 
-- Data Science – Prinston Smart Engineers (2026)
-- Machine Learning – Zephyr Technologies & Solutions (2025)
+- Data Science Certification – Prinston Smart Engineers (2026)
+- Machine Learning Certification – Zephyr Technologies & Solutions (2025)
 - Python 101 for Data Science
-- AI Fundamentals – IBM SkillsBuild
+- IBM SkillsBuild – AI Fundamentals
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Krithikadp759&show_icons=true&theme=default&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krithikadp759&layout=compact&theme=default&hide_border=true" height="165" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Krithikadp759&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krithikadp759&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Krithikadp759&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Let's Connect
 
-<p align="left">
+I'm always interested in connecting with developers, recruiters and technology professionals.
+
+<p align="center">
   <a href="https://www.linkedin.com/in/krithika-d-p-850123257/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
-
   <a href="https://github.com/Krithikadp759">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
   </a>
-
   <a href="https://krithika-ai-soul.lovable.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=googlechrome" />
+    <img src="https://img.shields.io/badge/Portfolio-Explore-purple?style=for-the-badge&logo=googlechrome" />
   </a>
 </p>
 
----
-
 <p align="center">
-  <b>Thank you for visiting my GitHub profile! ⭐</b>
-</p>
-
-<p align="center">
-  Always learning, building and improving.
+  ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
 </p>
 
 
